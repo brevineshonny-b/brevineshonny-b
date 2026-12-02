@@ -40,11 +40,13 @@
 **Serem Boys High School**
 - Completed secondary education
 
+---
+
 ## 🚀 Featured Projects
 
 ### 🎮 1. Python Number Guessing Game
 
-A beginner Python project where the player tries to guess a randomly generated number.
+A Python game where the player tries to guess a randomly generated number.
 
 <p align="center">
   <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/number%E2%80%94guessing%E2%80%94game.jpg?raw=true" width="500" alt="Python Number Guessing Game">
@@ -52,9 +54,15 @@ A beginner Python project where the player tries to guess a randomly generated n
 
 **Source Code:** [View Python Projects](https://github.com/brevineshonny-b/python-projects)
 
+---
+
 ### 🧮 2. Python Calculator
 
-An interactive calculator built with Python.
+An interactive calculator built using Python.
+
+<p align="center">
+  <img src="https://github.com/brevineshonny-b/python-projects/blob/main/calculator-preview.png?raw=true" width="600" alt="Python Calculator Preview">
+</p>
 
 **Features:**
 - Addition
@@ -66,13 +74,17 @@ An interactive calculator built with Python.
 
 **Source Code:** [View Calculator](https://github.com/brevineshonny-b/python-projects/blob/main/calculator.py)
 
+---
+
 ### 🌌 3. Python Galaxy Animation
 
-A creative Python animation project featuring a colourful galaxy.
+A creative Python project featuring a colourful galaxy animation.
 
 **Project Video:** [Watch Galaxy Animation](https://github.com/brevineshonny-b/python-projects/blob/main/python%E2%80%94galaxy.mp4)
 
 **Source Code:** Coming soon.
+
+---
 
 ### 🌐 4. Personal Portfolio Website
 
@@ -81,9 +93,11 @@ My personal website showcasing my background, education, skills and projects.
 - [Visit My Portfolio](https://brevineshonny-b.github.io/my-first-website-2026/)
 - [View Website Source Code](https://github.com/brevineshonny-b/my-first-website-2026)
 
+---
+
 ## 📂 More Python Projects
 
-All my Python projects are available here:
+Explore my Python programming work:
 
 [Open My Python Projects Repository](https://github.com/brevineshonny-b/python-projects)
 
