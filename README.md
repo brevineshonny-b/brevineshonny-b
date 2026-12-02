@@ -18,9 +18,8 @@
 - 🎓 Studying Computer Science Level 6 at The Kisumu National Polytechnic.
 - 💻 Learning Python programming.
 - 🌐 Building websites using HTML and CSS.
-- 🔐 Interested in Cybersecurity and computer systems.
-- 🚀 Improving my programming skills through practical projects.
-- 📚 Always willing to learn new technologies.
+- 🔐 Interested in cybersecurity and computer systems.
+- 🚀 Improving my skills through practical projects.
 
 ## 🛠️ Technologies & Skills
 
@@ -43,17 +42,28 @@
 
 ## 🚀 Featured Projects
 
-### 1. Personal Portfolio Website
+### 🎮 1. Python Number Guessing Game
+
+A beginner Python project where the player tries to guess a randomly generated number.
+
+<p align="center">
+  <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/number%E2%80%94guessing%E2%80%94game.jpg?raw=true" width="500" alt="Python Number Guessing Game">
+</p>
+
+### 🌌 2. Python Galaxy Project
+
+A creative Python project exploring graphics and animation.
+
+<p align="center">
+  <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/python%E2%80%94galaxy.mp4" width="500" alt="Python Galaxy Project">
+</p>
+
+### 🌐 3. Personal Portfolio Website
+
 My personal website showcasing my background, education, skills and projects.
 
-- 🌐 [Visit My Portfolio](https://brevineshonny-b.github.io/my-first-website-2026/)
-- 💻 [View Website Source Code](https://github.com/brevineshonny-b/my-first-website-2026)
-
-### 2. Python Number Guessing Game
-A beginner Python project where a player tries to guess a randomly generated number.
-
-### 3. Python Galaxy Project
-A creative Python project exploring graphics and animation.
+- [Visit My Portfolio](https://brevineshonny-b.github.io/my-first-website-2026/)
+- [View Website Source Code](https://github.com/brevineshonny-b/my-first-website-2026)
 
 ## 🎯 My Goals
 
@@ -66,10 +76,10 @@ A creative Python project exploring graphics and animation.
 
 ## 🌍 Connect With Me
 
-- 💻 [GitHub Profile](https://github.com/brevineshonny-b)
-- 🌐 [My Portfolio Website](https://brevineshonny-b.github.io/my-first-website-2026/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/brevine-shonny-7335293a5)
-- 📘 [Facebook](https://www.facebook.com/profile.php?id=61593984364382)
+- [GitHub Profile](https://github.com/brevineshonny-b)
+- [Portfolio Website](https://brevineshonny-b.github.io/my-first-website-2026/)
+- [LinkedIn](https://www.linkedin.com/in/brevine-shonny-7335293a5)
+- [Facebook](https://www.facebook.com/profile.php?id=61593984364382)
 
 ---
 
