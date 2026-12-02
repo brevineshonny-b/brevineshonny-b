@@ -50,17 +50,11 @@ A beginner Python project where the player tries to guess a randomly generated n
   <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/number%E2%80%94guessing%E2%80%94game.jpg?raw=true" width="500" alt="Python Number Guessing Game">
 </p>
 
-### 🌌 2. Python Galaxy Project
+**Source Code:** [View Python Projects](https://github.com/brevineshonny-b/python-projects)
 
-A creative Python project exploring graphics and animation.
+### 🧮 2. Python Calculator
 
-<p align="center">
-  <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/python%E2%80%94galaxy.mp4" width="500" alt="Python Galaxy Project">
-</p>
-
-### 🧮 3. Python Calculator
-
-A simple interactive calculator built with Python.
+An interactive calculator built with Python.
 
 **Features:**
 - Addition
@@ -71,12 +65,27 @@ A simple interactive calculator built with Python.
 - Continuous calculations
 
 **Source Code:** [View Calculator](https://github.com/brevineshonny-b/python-projects/blob/main/calculator.py)
+
+### 🌌 3. Python Galaxy Animation
+
+A creative Python animation project featuring a colourful galaxy.
+
+**Project Video:** [Watch Galaxy Animation](https://github.com/brevineshonny-b/python-projects/blob/main/python%E2%80%94galaxy.mp4)
+
+**Source Code:** Coming soon.
+
 ### 🌐 4. Personal Portfolio Website
 
 My personal website showcasing my background, education, skills and projects.
 
 - [Visit My Portfolio](https://brevineshonny-b.github.io/my-first-website-2026/)
 - [View Website Source Code](https://github.com/brevineshonny-b/my-first-website-2026)
+
+## 📂 More Python Projects
+
+All my Python projects are available here:
+
+[Open My Python Projects Repository](https://github.com/brevineshonny-b/python-projects)
 
 ## 🎯 My Goals
 
@@ -89,10 +98,10 @@ My personal website showcasing my background, education, skills and projects.
 
 ## 🌍 Connect With Me
 
-- [GitHub Profile](https://github.com/brevineshonny-b)
-- [Portfolio Website](https://brevineshonny-b.github.io/my-first-website-2026/)
-- [LinkedIn](https://www.linkedin.com/in/brevine-shonny-7335293a5)
-- [Facebook](https://www.facebook.com/profile.php?id=61593984364382)
+- 💻 [GitHub Profile](https://github.com/brevineshonny-b)
+- 🌐 [Portfolio Website](https://brevineshonny-b.github.io/my-first-website-2026/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/brevine-shonny-7335293a5)
+- 📘 [Facebook](https://www.facebook.com/profile.php?id=61593984364382)
 
 ---
 
