@@ -103,9 +103,7 @@ My personal website showcasing my background, skills and programming projects.
 
 ## 📂 All My Python Projects
 
-Explore my dedicated Python repository.
-
-[🐍 Open Python Projects Repository](https://github.com/brevineshonny-b/python-projects)
+[🐍 Explore My Python Projects Repository](https://github.com/brevineshonny-b/python-projects)
 
 ---
 
@@ -116,6 +114,16 @@ Explore my dedicated Python repository.
 <img src="https://github-readme-stats.vercel.app/api?username=brevineshonny-b&show_icons=true&theme=tokyonight" width="100%" alt="GitHub Statistics">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brevineshonny-b&layout=compact&theme=tokyonight" width="100%" alt="Most Used Languages">
+
+</div>
+
+---
+
+## 📈 My Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=brevineshonny-b&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph">
 
 </div>
 
