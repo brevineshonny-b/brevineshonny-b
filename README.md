@@ -109,6 +109,18 @@ Explore my dedicated Python repository.
 
 ---
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=brevineshonny-b&show_icons=true&theme=tokyonight" width="100%" alt="GitHub Statistics">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brevineshonny-b&layout=compact&theme=tokyonight" width="100%" alt="Most Used Languages">
+
+</div>
+
+---
+
 ## 🎯 My Goals
 
 - Become a skilled software developer.
