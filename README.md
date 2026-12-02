@@ -58,7 +58,20 @@ A creative Python project exploring graphics and animation.
   <img src="https://github.com/brevineshonny-b/my-first-website-2026/blob/main/python%E2%80%94galaxy.mp4" width="500" alt="Python Galaxy Project">
 </p>
 
-### 🌐 3. Personal Portfolio Website
+### 🧮 3. Python Calculator
+
+A simple interactive calculator built with Python.
+
+**Features:**
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Error handling
+- Continuous calculations
+
+**Source Code:** [View Calculator](https://github.com/brevineshonny-b/python-projects/blob/main/calculator.py)
+### 🌐 4. Personal Portfolio Website
 
 My personal website showcasing my background, education, skills and projects.
 
