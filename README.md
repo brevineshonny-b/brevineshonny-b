@@ -4,9 +4,7 @@
   Welcome to my GitHub profile!
 </p><p align="center">
   I am a Computer Science Level 6 student at The Kisumu National Polytechnic, interested in programming, web development and cybersecurity.
-</p>---
-
-🚀 About Me
+</p>🚀 About Me
 
 - 🎓 Studying Computer Science Level 6
 - 🐍 Learning Python programming
@@ -24,38 +22,43 @@
   <img src="https://img.shields.io/badge/JavaScript-Exploring-yellow?logo=javascript" alt="JavaScript">
 </p>📂 Featured Projects
 
-🎮 Python Number Guessing Game
+🎮 1. Python Number Guessing Game
 
-A beginner project using Python, random numbers and user input.
+A beginner Python project using random numbers and user input.
 
-🌌 Python Galaxy Project
+🌌 2. Python Galaxy Project
 
 A visual project exploring Python graphics and animation.
 
-🌐 Personal Portfolio Website
+🌐 3. Personal Portfolio Website
 
 My personal website built with HTML, CSS and JavaScript.
 
-"Visit My Portfolio" (https://brevineshonny-b.github.io/my-first-website-2026/)
-
-"View My Website Source Code" (https://github.com/brevineshonny-b/my-first-website-2026)
+- "🌍 Visit My Portfolio" (https://brevineshonny-b.github.io/my-first-website-2026/)
+- "💻 View Website Source Code" (https://github.com/brevineshonny-b/my-first-website-2026)
 
 🎯 My Goals
 
-- Improve my programming skills.
+- Improve my Python programming skills.
 - Build more practical projects.
 - Learn software development.
 - Develop my cybersecurity knowledge.
+- Continue growing as a technology professional.
 
-🌍 Connect With Me
-
-- "GitHub Profile" (https://github.com/brevineshonny-b)
-- "LinkedIn" (https://www.linkedin.com/in/brevine-shonny-7335293a5)
-- "Facebook" (https://www.facebook.com/profile.php?id=61593984364382)
-- "Personal Portfolio" (https://brevineshonny-b.github.io/my-first-website-2026/)
-
----
+📊 My GitHub Statistics
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=brevineshonny-b&show_icons=true&theme=tokyonight" alt="GitHub statistics">
+</p>💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brevineshonny-b&layout=compact&theme=tokyonight" alt="Most used languages">
+</p>🌍 Connect With Me
+
+<p>
+  <a href="https://github.com/brevineshonny-b">GitHub</a> |
+  <a href="https://www.linkedin.com/in/brevine-shonny-7335293a5">LinkedIn</a> |
+  <a href="https://www.facebook.com/profile.php?id=61593984364382">Facebook</a>
+</p><p align="center">
   ⭐ Thanks for visiting my GitHub profile!
 </p>
